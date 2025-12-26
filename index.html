@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yusuf — Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#">Yusuf</a>
+            <nav class="nav" id="nav">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☀︎</button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Hello, I'm Yusuf</h1>
+                <p class="lead">A passionate developer building clean, modern web experiences.</p>
+                <div class="hero-cta">
+                    <a class="btn" href="#projects">View Projects</a>
+                    <a class="btn ghost" href="#contact">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="container about">
+            <h2>About Me</h2>
+            <p>I build simple, modern front-end applications and prototypes. I enjoy solving problems with tidy code, good UX, and accessible design.</p>
+            <ul class="skills">
+                <li>HTML &amp; CSS (responsive)</li>
+                <li>JavaScript (vanilla / frameworks)</li>
+                <li>UX &amp; Accessibility</li>
+            </ul>
+        </section>
+
+        <section id="projects" class="container projects">
+            <h2>Projects</h2>
+            <div id="projectsGrid" class="grid"></div>
+        </section>
+
+        <section id="contact" class="container contact">
+            <h2>Contact</h2>
+            <p>If you'd like to collaborate or see more, send a message below.</p>
+            <form id="contactForm" class="contact-form">
+                <input type="text" id="name" placeholder="Your name" required>
+                <input type="email" id="email" placeholder="Your email" required>
+                <textarea id="message" rows="5" placeholder="Message" required></textarea>
+                <button type="submit" class="btn">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>&copy; <span id="year"></span> Yusuf — Built with a simple modern template.</span>
+            <div class="social">
+                <a href="#" aria-label="GitHub">GitHub</a>
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
